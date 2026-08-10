@@ -17,7 +17,8 @@ Here are some ideas to get you started:
 <!-- GitHub个人主页 -->
 
 <!-- 顶部大图 -->
-![蓝若冰](./ruobing.png)
+![蓝若冰](https://p3-flow-image-sign.byteimg.com/ocean-cloud-tos/9a013421393b41489400201404143311~tplv-a9rns2rl98-image.image)
+
 
 <h2 align="center">👋 Hello，欢迎来到我的主页</h2>
 
